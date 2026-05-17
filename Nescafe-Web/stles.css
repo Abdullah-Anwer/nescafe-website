@@ -1,0 +1,450 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+h1 , p , h2 , h3 {
+  text-shadow: 0 2px 5px rgba(0,0,0,0.7);
+}
+
+/* Scroll Bar St */
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: #ffffff;
+}
+
+
+::-webkit-scrollbar-thumb {
+  background: rgb(43, 0, 0);
+  border-radius: 10px;
+}
+
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(53, 1, 1);
+}
+
+/* Scroll Bar End */
+
+/* nav st */
+
+nav {
+  display: flex;
+  padding: 2vh;
+  width: 100%;
+  justify-content: space-between;
+  padding-right: 15vw;
+  font-family: 'DM Sans', sans-serif;
+  position: absolute;
+  background: transparent;
+}
+
+.right {
+  display: flex;
+  gap: 20px;
+  width: 60%;
+  justify-content: space-around;
+}
+
+.left {
+  display: flex;
+  justify-content: space-around;
+}
+
+.left img {
+  width: 12.2vw;
+  display: flex;
+  justify-content: left;
+}
+
+.right a {
+  text-decoration: none;
+  color: white;
+  display: flex;
+  align-items: last baseline;
+}
+
+.right .btn {
+  color: white;
+  padding: 17px;
+  font-size: large;
+  border-radius: 10px 0px 25px 0px;
+  background-color: #af1316;
+  border-style: none;
+  cursor: pointer;
+  margin-left: 5vw;
+}
+
+.btn:hover {
+  background-color: #ffffff;
+  color: black;
+  border-radius: 25px 0px 10px 0px;
+  transition: 1.5s ease;
+}
+
+.right .pages {
+  position: relative;
+  text-decoration: none;
+  color: white;
+}
+
+
+.right a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background: red;
+  transition: 0.3s ease;
+}
+
+
+.right a:hover::after {
+  width: 100%;
+}
+
+/* nav end */
+
+/* home st */
+
+.home {
+  background: 
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url('./assets/homeimg.jpg');
+  background-position: right;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  gap: 30px;
+  text-align: center;
+  padding: 0px 40px 0px 40px;
+  
+}
+
+.home .heading {
+  font-size: 1.6vw;
+  display: flex;
+  color: white;
+  font-family: "Nescafe Sans Bold";
+}
+
+.home .para1 {
+  color: white;
+  font-weight: lighter;
+  font-size: 2vw;
+  font-family: 'Titillium Web', sans-serif;
+  padding-bottom: 13%;
+}
+
+.arrow {
+  padding-top: 2%;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  font-size: 30px;
+}
+
+.arrow {
+  animation: bounce 1.5s infinite;
+}  
+
+@keyframes bounce {
+
+  0%,
+  100% {
+    transform: translate(-50%, 0);
+  }
+
+  50% {
+    transform: translate(-50%, 12px);
+  }
+}
+
+/* home end */
+
+/* Story St */
+
+.story {
+  display: flex;
+  justify-content: space-around;
+  margin: 100px 0 100px 0;
+  padding: 0px 6vw 0px 6vw;
+}
+
+.storyBox {
+  width: 40vw;
+  height: 80vh;
+  border-radius: 30px 0px 30px 0px;
+  color: white;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.storyleft {
+  background: 
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url('./assets/img3.jpg');
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-color: rgb(175, 175, 175);
+  padding: 7vw 6vw 6vw 6vw;
+  background-size: 750px;
+  background-position: 5%;
+}
+
+.storyright {
+  background-image: url(./assets/img5.jpg);
+  background: 
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url('./assets/img5.jpg');
+  background-attachment: fixed;
+  padding: 7vw 2vw 2vw 2vw;
+  background-size: 750px;
+
+}
+
+.storyPara {
+  font-size: 20px;
+  color: rgba(255, 255, 255, 0.848);
+}
+
+.storyh1 {
+  font-size: 2.5em;
+}
+
+.storybtn {
+  color: white;
+  border: 2px solid white;
+  background: transparent;
+  padding: 13px;
+  border-radius: 0 0 15px 0;
+  margin-top: 50px;
+}
+
+.storybtn:hover {
+  border-radius: 20px 0 0px 0;
+  transition: 1s ease;
+  background-color: white;
+  color: black;
+}
+
+/* story end */
+
+
+/* Product st */
+
+.product {
+  background: 
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.287)),
+    url('./assets/img11.png');
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.prodheading1,
+.prodheading2 {
+  font-family: 'Titillium Web', sans-serif;
+  font-size: 70px;
+  color: rgba(0, 0, 0);
+  margin-top: 20px;
+  padding: 70px 25px 0 25px;
+}
+
+.prodpara1,
+.prodpara2 {
+  font-family: 'Poppins', sans-serif;
+  color: rgba(0, 0, 0);
+  font-size: 20px;
+  margin-top: 20px;
+  padding: 0 25px 0 5px;
+}
+
+.prodpara1 {
+  width: 45%;
+}
+
+.prodpara2 {
+  padding-left: 45%;
+}
+
+.prodheading2 {
+  text-align: right;
+}
+
+.productline2 {
+  margin-top: 28vh;
+}
+
+.aboutProducts1,
+.aboutProducts2 {
+  display: flex;
+}
+
+.seeMoreProd {
+  text-align: center;
+  color: black;
+  font-family: 'Titillium Web', sans-serif;
+}
+
+.seeMoreProd .seemore {
+  border: 2px solid rgb(0, 0, 0);
+  background: transparent;
+  padding: 13px;
+  border-radius: 0 0 15px 0;
+  margin-top: 20px;
+  margin-bottom: 70px;
+}
+
+.seemore:hover {
+  background-color: black;
+  color: white;
+  border-radius: 15px 0 0px 0;
+  transition: 1s ease;
+}
+
+/* product end */
+
+/* mission st */
+
+.mission {
+  padding: 7vw 4vw 7vw 2vw;
+  background: 
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url('./assets/vid.gif');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.missionline2 h1 {
+  font-family: "Nescafe Sans Bold";
+  font-size: 45px;
+  color: #fff;
+  text-align: left;
+  margin-right: 37%;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.missionline2 p {
+  color: white;
+  font-weight: lighter;
+  font-size: 1.2vw;
+  font-family: 'Titillium Web', sans-serif;
+}
+
+.missionbtn {
+  color: white;
+  border: 2px solid white;
+  background: transparent;
+  padding: 13px;
+  border-radius: 0 0 15px 0;
+  margin-top: 25px;
+}
+
+.missionbtn:hover {
+  border-radius: 20px 0 0px 0;
+  transition: 1s ease;
+  background-color: white;
+  color: black;
+}
+
+.missionline1 p {
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+  letter-spacing: 5px;
+}
+
+.missionline1 img {
+  width: 50px;
+}
+
+.missionline1 {
+  display: flex;
+  gap: 10px;
+}
+
+/* mission end */
+
+/* contact st */
+
+.contact {
+  background-color: #000;
+  color: white;
+  text-align: center;
+  background-image: url(./assets/img15.png);
+  background-position: right;
+  background-repeat: no-repeat;
+
+}
+
+.aboutcontact img {
+  width: 20vw;
+
+}
+
+.aboutcontact p {
+  font-family: 'Titillium Web', sans-serif;
+  color: #fff;
+  font-size: 20px;
+  text-align: center;
+  margin-top: -50px;
+  margin-bottom: 15px;
+}
+
+.connections {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px;
+  padding-bottom: 50px;
+}
+
+/* contact end */
+
+/* footer st */
+
+.footer {
+  background-color: #0f0f0f;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  padding: 40px 100px 150px 100px ;
+}
+
+.aboutfooterPara {
+  font-size: 17px;
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+}
+
+.aboutfooterPolicy .footerpolicy {
+  color: #fff;
+  text-decoration: none;
+  position: relative;
+  margin-right: 30px;
+  font-family:'Poppins', sans-serif ;
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+}
+.aboutfooterPolicy{
+  display: flex;
+}
+
+.footerimg{
+  width:1.2%;
+}
